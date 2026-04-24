@@ -1,0 +1,132 @@
+*{
+    padding: 0;
+    margin: 0;
+    color: beige;
+    font-family: sans-serif;
+}
+body{
+    background-color: #28242e;
+    display: flex;
+}
+.img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    overflow: hidden;
+    border:2px beige  solid;
+    flex-shrink: 0;
+}
+.profile{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-left: 10px;
+}
+.img img{
+    width: 100%;
+    
+}
+.menu{
+    background-color: #3b344d;
+    height: 100vh;
+    width: 70px;
+    margin-right: 10px;
+    padding: 10 0px;
+    overflow: hidden;
+    transition: 0.5s;
+}
+.menu ul{
+    list-style: none;
+    position: relative;
+    height: 100%;
+}
+.menu:hover{
+    width: 260px;
+}
+ul li a{
+    display: block;
+    text-decoration: none;
+    padding: 15px;
+    margin: 10px ;
+    border-radius: 9px;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    box-shadow: 0px 8px 14px rgba(0, 0, 0, 0.1);
+}
+ul li a:hover , td:hover{
+    background-color: #ffffff55;
+
+}
+.log-out{
+    position: absolute;
+    bottom: 0;
+}
+.log-out a{
+    background-color: rgb(74, 3, 3);
+}
+ul li a i{
+    font-size: 20px;
+}
+.content{
+    width: 90%;
+    margin: 10px;
+}
+.title{
+    background-color: #7b2cbf;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+    border-radius: 7px;
+    margin: 8px 0;
+}
+.data{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.data .box{
+    background-color: #3b344d;
+    height: 150px;
+    flex-basis: 150px;
+    flex-grow: 1;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.data .box i{
+    font-size: 40px;
+}
+.data .box .info{
+    text-align: center;
+}
+.data .box .info span{
+    font-size: 25px;
+}
+table{
+    width: 100%;
+    text-align: center;
+    border-spacing: 7px;
+}
+td,th{
+    background-color: #3b344d;
+    height: 50px;
+    border-radius: 12px;
+}
+th{
+    background-color:#7b2cbf ;
+}
+.price , .count{
+    padding: 6px;
+    border-radius: 7px;
+}
+.price{
+    background-color:#a195a8 ;
+}
+.count{
+    background-color: #756c8d;
+}
